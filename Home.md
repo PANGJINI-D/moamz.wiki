@@ -1,1 +1,1 @@
-Welcome to the moamz wiki!
+## 👋 MOAMZ 프로젝트 WIKI입니다.
